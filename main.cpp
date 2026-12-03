@@ -7,12 +7,6 @@ void bit_flip() {
     (void)flipped;
 }
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void count_bits() {
     unsigned int n = 0b10110101u;
     int bits = 0;
@@ -30,19 +24,18 @@ void cube_value() {
 }
 
 extern "C" int placid_summit();
-extern "C" void frost_meadow();
-extern "C" void misty_delta();
-extern "C" void placid_beacon();
-extern "C" void cobalt_ember();
+extern "C" void cobalt_thicket();
+extern "C" void misty_harbor();
+extern "C" void vivid_compass();
+extern "C" void noble_compass();
 
 int main() {
     bit_flip();
-    square_value();
     count_bits();
     cube_value();
-    frost_meadow();
-    misty_delta();
-    placid_beacon();
-    cobalt_ember();
+    cobalt_thicket();
+    misty_harbor();
+    vivid_compass();
+    noble_compass();
     return placid_summit();
 }
